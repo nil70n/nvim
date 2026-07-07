@@ -10,7 +10,7 @@ opt.swapfile = false -- don't create swapfile
 opt.undofile = false -- disable persistent undo
 
 -- Clipboard
-opt.clipboard:append { 'unnamedplus' }
+-- opt.clipboard:append { 'unnamedplus' }
 
 -- Relative Numbers
 opt.number = true
