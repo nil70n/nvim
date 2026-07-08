@@ -72,6 +72,7 @@ M.register_maps = function(buf)
       f = { function() vim.lsp.buf.format { async = true } end, 'Format Document' },
     }
   }, lead_opts)
+
 end
 
 return M
